@@ -13,6 +13,9 @@ The Pressidium Performance plugin is designed to supercharge your site’s speed
 
 ### Automatic installation
 
+> [!NOTE]
+> The plugin has been submitted for review to be added to the WordPress Plugin Directory. Until it’s approved, you can only install it manually.
+
 Automatic installation is the easiest option — WordPress will handle the file transfer, and you won’t need to leave your web browser.
 
 1. Log in to your WordPress dashboard
