@@ -6,7 +6,7 @@ The Pressidium Performance plugin is designed to supercharge your site’s speed
 
 ## Requirements
 
-- **WordPress 6.7** or later
+- **WordPress 6.9** or later
 - **PHP 8.1** or later
 
 ## Installation
